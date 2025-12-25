@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>huiTool - 探索最佳 AI 工具</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fa-solid fa-robot"></i>
+                <span>huiTool</span>
+            </div>
+            <nav class="nav">
+                <a href="#" class="active">首页</a>
+                <a href="#">最新</a>
+                <a href="#">关于</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn-primary">提交工具</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>发现 & 探索最佳 <span class="gradient-text">AI 工具</span></h1>
+                <p class="subtitle">汇集全球最前沿的人工智能应用，助你提升工作效率</p>
+                
+                <div class="search-container">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="searchInput" placeholder="搜索 AI 工具 (例如: 写作, 绘画, 编程...)">
+                </div>
+
+                <div class="categories" id="categoryContainer">
+                    <button class="category-btn active" data-category="all">全部</button>
+                    <!-- Categories will be injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <section class="tools-section">
+            <div class="container">
+                <div class="tools-grid" id="toolsGrid">
+                    <!-- Tool cards will be injected by JS -->
+                </div>
+                <div class="no-results" id="noResults" style="display: none;">
+                    <i class="fa-regular fa-face-frown"></i>
+                    <p>没有找到相关工具</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-robot"></i>
+                    <span>huiTool</span>
+                </div>
+                <p class="copyright">© 2024 huiTool. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
